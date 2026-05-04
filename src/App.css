@@ -1,0 +1,46 @@
+
+.address-block p {
+                    font-size:13px;
+                    padding-bottom: 3px;
+                    margin-bottom: 0px !important;
+                  }
+.address-block
+{
+  margin-top: 15px;
+}
+@media (max-width:991px){
+  .nav-item {
+    position: relative !important;
+    padding: 15px 6px 14px 6px !important;
+}
+ 
+.header-cart-btn { height: 38px !important }
+ 
+}
+
+@media (max-width: 767px) {
+    .nav-item {
+        width: 100%;
+        padding: 8px 10px 7px 5px !important;
+    }
+}
+.three-col-ul {
+    column-count: 3;
+}
+.categoriesList {
+  list-style: none;
+  padding-left: 15px;
+}
+
+.categoriesList li {
+  padding: 6px 0;
+}
+
+.categoriesList li.has-children > a {
+  font-weight: bold;
+}
+
+.categoriesList i {
+  font-size: 12px;
+  margin-left: 6px;
+}
